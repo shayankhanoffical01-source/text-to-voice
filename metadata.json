@@ -1,0 +1,6 @@
+{
+  "name": "Sada Voice Studio",
+  "description": "Studio-grade male voiceover generator for commercial ads and Roman Urdu marketing scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
